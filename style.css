@@ -645,10 +645,11 @@ body:has(.board-sheet) .page-hero .memo { grid-column: 1 / -1; }
 .mosaic > div { overflow: hidden; background: var(--paper-2); }
 .mosaic img { width: 100%; height: 100%; object-fit: cover; }
 .mosaic .m-main { grid-row: 1 / 3; }
-.mosaic .m-main img { object-position: 50% 60%; }
+.mosaic .m-main img { object-position: 62% 50%; }
 .mosaic .m-wide { grid-column: 2 / 4; }
-.mosaic .m-wide img { object-position: 50% 45%; }
+.mosaic .m-wide img { object-position: 50% 62%; }
 .mosaic > div:nth-child(3) img { object-position: 49% 50%; }
+.mosaic > div:nth-child(4) img { object-position: 55% 45%; }
 
 .docket-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 clamp(24px, 3vw, 40px); }
 .docket-grid .docket-group { margin-top: 48px; }

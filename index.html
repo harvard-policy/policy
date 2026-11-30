@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Young+Serif&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=202611152342">
+<link rel="stylesheet" href="style.css?v=202611301600">
 <script>document.documentElement.className += ' js';</script>
 </head>
 <body>
@@ -34,19 +34,20 @@
 <section class="hero" aria-labelledby="title">
   <div class="wrap grid">
     <div class="memo cut-top-corners">
-      <h1 id="title">Harvard's student think tank</h1>
-      <div class="memo-body">
-        <div>
+      <div class="hero-body">
+        <div class="mosaic">
+          <div><img src="assets/midpoint/audience-1600.jpg" srcset="assets/midpoint/audience-800.jpg 800w, assets/midpoint/audience-1600.jpg 1600w" sizes="(max-width: 560px) 92vw, 46vw" alt="A full Weil Town Hall listening to research teams present at the Fall 2026 midpoint" width="1600" height="1064" fetchpriority="high"></div>
+          <div><img src="assets/midpoint/discussion-1600.jpg" srcset="assets/midpoint/discussion-800.jpg 800w, assets/midpoint/discussion-1600.jpg 1600w" sizes="(max-width: 560px) 46vw, 22vw" alt="Students around the tables of Weil Town Hall discussing a team’s findings" width="1600" height="1064" fetchpriority="high"></div>
+          <div><img src="assets/midpoint/break-1600.jpg" srcset="assets/midpoint/break-800.jpg 800w, assets/midpoint/break-1600.jpg 1600w" sizes="(max-width: 560px) 46vw, 22vw" alt="A Policy Program member smiling during the pizza break at the midpoint" width="1600" height="1064" fetchpriority="high"></div>
+        </div>
+        <h1 id="title">Harvard's student think tank</h1>
+        <div class="hero-copy">
           <p class="memo-lead">The Policy Program is the Harvard Institute of Politics' independent, undergraduate-run think tank. Since 2007, student research teams have taken on pressing policy questions and published open-access briefs on health care, technology, education, the economy and more.</p>
           <div class="memo-actions">
             <a class="btn" href="briefs/">Read our briefs</a>
             <a class="link" href="#research-title">See this semester's research</a>
           </div>
         </div>
-        <figure class="plate">
-          <div class="plate-frame"><img src="assets/grouppolicy.jpg" alt="Two Policy Program co-chairs presenting to a full lecture hall of student researchers" width="1000" height="747" fetchpriority="high"></div>
-          <figcaption>Spring 2025 midpoint presentation</figcaption>
-        </figure>
       </div>
     </div>
   </div>
@@ -89,31 +90,36 @@
     <div class="section-head" data-reveal>
       <h2 id="research-title">This semester's research</h2>
       <p>Four teams are at work in Fall 2026. Here is what each one is taking on.</p>
-      <img src="assets/ioppolicy2.png" alt="The Declaration of Independence and the Constitution, rolled together" width="1181" height="611" loading="lazy">
     </div>
     <div class="docket scallop-y" data-reveal>
       <h3>Fall 2026</h3>
-      <p>Research teams and their projects</p>
+      <p>Research teams and their projects, photographed at the midpoint</p>
+      <div class="docket-grid">
           <div class="docket-group">
+            <a class="docket-photo" href="teams/health" tabindex="-1"><img src="assets/midpoint/health-1600.jpg" srcset="assets/midpoint/health-800.jpg 800w, assets/midpoint/health-1600.jpg 1600w" sizes="(max-width: 860px) 90vw, 24vw" alt="The Health Policy team presenting under the Weil Town Hall sign" width="1600" height="1064" loading="lazy" decoding="async"></a>
             <h4><a href="teams/health">Health Policy</a></h4>
             <p class="docket-topic">Researching the opioid epidemic in rural Massachusetts and advocating for statewide reform.</p>
             <p class="docket-leads">Led by Ifra Iyoob, Nneamaka Onyia, Zinia Khattar</p>
           </div>
           <div class="docket-group">
+            <a class="docket-photo" href="teams/immigration" tabindex="-1"><img src="assets/midpoint/immigration-1600.jpg" srcset="assets/midpoint/immigration-800.jpg 800w, assets/midpoint/immigration-1600.jpg 1600w" sizes="(max-width: 860px) 90vw, 24vw" alt="The Immigration Policy team presenting its E-Verify infographic" width="1600" height="1064" loading="lazy" decoding="async"></a>
             <h4><a href="teams/immigration">Immigration Policy</a></h4>
             <p class="docket-topic">Working with NYC Mayor Zohran Mamdani's Office of Immigrant Affairs to protect undocumented children and project the economic cost of federal policy changes.</p>
             <p class="docket-leads">Led by Zach Berg, Audrey Lin, Evelyn Ferguson</p>
           </div>
           <div class="docket-group">
+            <a class="docket-photo" href="teams/tech-policy" tabindex="-1"><img src="assets/midpoint/tech-1600.jpg" srcset="assets/midpoint/tech-800.jpg 800w, assets/midpoint/tech-1600.jpg 1600w" sizes="(max-width: 860px) 90vw, 24vw" alt="The Technology Policy team presenting on corporations’ First Amendment rights" width="1600" height="1064" loading="lazy" decoding="async"></a>
             <h4><a href="teams/tech-policy">Technology Policy</a></h4>
             <p class="docket-topic">Working with DrumWave and the International Data Reserve to inform the federal Data Savings Act on data compensation for AI technologies.</p>
             <p class="docket-leads">Led by Jack Rubin, Austin Li, Prayush Mishra</p>
           </div>
           <div class="docket-group">
+            <a class="docket-photo" href="teams/midterms" tabindex="-1"><img src="assets/midpoint/midterms-1600.jpg" srcset="assets/midpoint/midterms-800.jpg 800w, assets/midpoint/midterms-1600.jpg 1600w" sizes="(max-width: 860px) 90vw, 24vw" alt="The Midterm Elections team presenting on influential policy issues in the 2026 midterms" width="1600" height="1064" loading="lazy" decoding="async"></a>
             <h4><a href="teams/midterms">Midterm Elections</a></h4>
             <p class="docket-topic">Exploring how money and organized interests are shaping the 2026 midterm elections.</p>
             <p class="docket-leads">Led by Ruby Arun, Ava Kanitkar, Arav Mehta</p>
           </div>
+      </div>
       <p class="hours">Teams meet weekly during the semester.<br>Briefs are published here when they are finished.</p>
     </div>
   </div>
@@ -198,6 +204,7 @@
     <div class="section-head" data-reveal>
       <h2 id="how">How a brief is made</h2>
       <p>Each team owns its research from the first question to publication. Agencies and experts working on the same issues sometimes share data and perspective along the way. The conclusions are the students' own.</p>
+      <img class="process-photo" src="assets/midpoint/questions-1600.jpg" srcset="assets/midpoint/questions-800.jpg 800w, assets/midpoint/questions-1600.jpg 1600w" sizes="(max-width: 860px) 90vw, 36vw" alt="A student asks a presenting team a question from the audience" width="1600" height="1064" loading="lazy" decoding="async">
     </div>
     <div class="slip zigzag-bottom" data-reveal>
       <h3>Before the semester</h3>
@@ -253,6 +260,6 @@
     </div>
   </div>
 </footer>
-<script src="site.js?v=202611152342"></script>
+<script src="site.js?v=202611301600"></script>
 </body>
 </html>

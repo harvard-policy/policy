@@ -672,3 +672,24 @@ body:has(.board-sheet) .page-hero .memo { grid-column: 1 / -1; }
   .docket-grid { grid-template-columns: 1fr; }
 }
 @media (prefers-reduced-motion: reduce) { .docket-photo img { transition: none; } }
+
+/* Infographic exhibit on brief pages */
+.exhibit { margin: 36px 0 8px; max-width: 720px; }
+.exhibit a { display: block; background: var(--paper-2); padding: clamp(8px, 1.2vw, 14px); }
+.exhibit img { display: block; width: 100%; height: auto; transition: transform .6s var(--ease); }
+.exhibit a:hover img, .exhibit a:focus-visible img { transform: scale(1.01); }
+.exhibit figcaption { margin-top: 10px; font-size: .9375rem; color: var(--muted); }
+.stat-list { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; max-width: 72ch; }
+.stat-list li:first-child { grid-column: 1 / -1; }
+@media (max-width: 480px) { .stat-list { grid-template-columns: 1fr; } }
+.stat-list li { background: var(--paper-2); padding: 18px 20px; display: grid; gap: 6px; align-content: start; }
+.stat-list b { font-family: var(--display); font-weight: 400; font-size: 2rem; line-height: 1; color: var(--crimson); }
+.stat-list span { font-size: 1rem; line-height: 1.4; }
+@media (prefers-reduced-motion: reduce) { .exhibit img { transition: none; } }
+.brief-item--thumb { display: grid; grid-template-columns: minmax(0, 1fr) clamp(160px, 26%, 260px); column-gap: clamp(18px, 2.5vw, 32px); }
+.brief-item--thumb > :not(.brief-thumb) { grid-column: 1; }
+.brief-thumb { grid-column: 2; grid-row: 1 / span 3; align-self: start; display: block; overflow: hidden; background: var(--paper-2); }
+.brief-thumb img { display: block; width: 100%; height: auto; transition: transform .6s var(--ease); }
+.brief-item--thumb:hover .brief-thumb img { transform: scale(1.03); }
+@media (max-width: 640px) { .brief-item--thumb { grid-template-columns: 1fr; } .brief-thumb { grid-column: 1; grid-row: auto; order: -1; margin-bottom: 14px; } }
+@media (prefers-reduced-motion: reduce) { .brief-thumb img { transition: none; } }
